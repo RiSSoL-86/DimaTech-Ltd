@@ -28,6 +28,14 @@ jobs:
       POSTGRES_DB: db1
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: pass
+      PROJECT_NAME: DimaTech-Ltd
+      DEBUG: "false"
+      JWT_SECRET_KEY: test-jwt-secret
+      JWT_ALGORITHM: HS256
+      JWT_ACCESS_TOKEN_EXPIRE_MINUTES: "15"
+      JWT_REFRESH_TOKEN_EXPIRE_DAYS: "7"
+      SECURITY_ADMIN_API_KEY: test-admin-api-key
+      SECURITY_WEBHOOK_SECRET_KEY: test-webhook-secret-key
 
     steps:
       - uses: actions/checkout@v4
