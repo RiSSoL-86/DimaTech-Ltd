@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+.idea
+
+# Virtualenv
+venv
+.venv
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Env files
+.env
+.env.*
+!.env.example
